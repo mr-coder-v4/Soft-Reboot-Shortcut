@@ -1,0 +1,16 @@
+schemaVersion: 1
+id: soft-reboot-shortcut
+name: Soft Reboot Shortcut
+summary: A lightweight KernelSU utility for restarting Android userspace without a full device reboot.
+description: README.md
+license: MIT
+homepage: https://github.com/mr-coder-v4/Soft-Reboot-Shortcut
+support: https://github.com/mr-coder-v4/Soft-Reboot-Shortcut/issues
+tags:
+  - utility
+  - system
+  - reboot
+icon: assets/icon.png
+authors:
+  - name: mr-coder-v4
+    url: https://github.com/mr-coder-v4
