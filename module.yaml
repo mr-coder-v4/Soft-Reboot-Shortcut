@@ -14,3 +14,5 @@ icon: assets/icon.png
 authors:
   - name: mr-coder-v4
     url: https://github.com/mr-coder-v4
+release:
+  assetPattern: "Soft-Reboot-Shortcut-KSU-v*.zip"
