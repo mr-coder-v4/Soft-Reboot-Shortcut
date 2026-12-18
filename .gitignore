@@ -1,0 +1,37 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Temporary files and logs
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# Build and packaging artifacts
+build/
+dist/
+out/
+*.apk
+*.apks
+*.aab
+
+# Local archives and extracted test copies
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Local test / device files
+*.img
+*.bin
+*.prop.bak
+
+# GitHub and local tooling
+.env
+.env.*

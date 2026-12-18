@@ -1,0 +1,6 @@
+id=soft-reboot-shortcut
+name=Soft Reboot Shortcut
+version=1.0
+versionCode=1
+author=mr-coder-v4
+description=Adds a KernelSU Action button and WebUI button for ksud soft-reboot.
