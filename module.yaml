@@ -1,0 +1,10 @@
+schemaVersion: 1
+id: soft-reboot-shortcut
+name: Soft Reboot Shortcut
+summary: A lightweight KernelSU module for one-tap Android userspace soft reboot.
+description: README.md
+license: MIT
+tags:
+  - utility
+  - system
+  - reboot
